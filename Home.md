@@ -9,7 +9,7 @@ Transform (Copy / Paste / Paste Mirror, Transform object, vertex, edge and faces
 </tr>
    <tr>
       <th align="left" width="10%"> Версія</th> <td width="5%">0.2.6</td>
-      <th align="left" width="10%"> Автор(и)</th> <td width="18%">3DMish (Mish7913)</td>
+      <th align="left" width="8%"> Автор(и)</th> <td width="18%">3DMish (Mish7913)</td>
    </tr>
    <tr>
       <th align="left"> Blender</th> <td>2.78</td>
