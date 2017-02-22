@@ -5,11 +5,11 @@ Transform (Copy / Paste / Paste Mirror, Transform object, vertex, edge and faces
 <table style="border: 1px solid #AAA; float: none;">
 <tr>
    <th rowspan="3" align="left" width="31%"><img border="0" src="https://3.bp.blogspot.com/-Fd8BfRxX60Y/WJjTd4CIc1I/AAAAAAAACnk/uYsVUD6il207Kj7TZRWf1pewNa4r5UNQQCLcB/s1600/transform.png" /></th>
-   <th align="left" width="23%">UI Розташування</th> <td colspan="3"> Group: 3DMish</td>
+   <th align="left" width="22%">UI Розташування</th> <td colspan="3"> Group: 3DMish</td>
 </tr>
    <tr>
       <th align="left"> Версія</th> <td width="5%">0.2.6</td>
-      <th align="left"> Автор(и)</th> <td width="25%">3DMish (Mish7913)</td>
+      <th align="left"> Автор(и)</th> <td width="24%">3DMish (Mish7913)</td>
    </tr>
    <tr>
       <th align="left"> Blender</th> <td>2.78</td>
