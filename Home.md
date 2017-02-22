@@ -4,7 +4,7 @@ Transform (Copy / Paste / Paste Mirror, Transform object, vertex, edge and faces
 
 <table style="border: 1px solid #AAA; float: none;">
 <tr>
-   <th rowspan="3" align="left" width="32%"><img border="0" src="https://3.bp.blogspot.com/-Fd8BfRxX60Y/WJjTd4CIc1I/AAAAAAAACnk/uYsVUD6il207Kj7TZRWf1pewNa4r5UNQQCLcB/s1600/transform.png" /></th>
+   <th rowspan="3" align="left" width="31%"><img border="0" src="https://3.bp.blogspot.com/-Fd8BfRxX60Y/WJjTd4CIc1I/AAAAAAAACnk/uYsVUD6il207Kj7TZRWf1pewNa4r5UNQQCLcB/s1600/transform.png" /></th>
    <th align="left" width="17%">UI Розташування</th> <td colspan="3"> Group: 3DMish</td>
 </tr>
    <tr>
