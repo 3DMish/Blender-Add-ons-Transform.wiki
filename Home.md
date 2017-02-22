@@ -8,7 +8,7 @@ Transform (Copy / Paste / Paste Mirror, Transform object, vertex, edge and faces
    <th align="left" width="20%">UI Розташування</th> <td colspan="3"> Group: 3DMish</td>
 </tr>
    <tr>
-      <th align="left" width="10%"> Версія</th> <td width="10%">0.2.6</td>
+      <th align="left" width="10%"> Версія</th> <td width="8%">0.2.6</td>
       <th align="left" width="10%"> Автор(и)</th> <td width="18%">3DMish (Mish7913)</td>
    </tr>
    <tr>
